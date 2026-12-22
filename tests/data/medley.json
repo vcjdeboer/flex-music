@@ -1,0 +1,798 @@
+[
+[
+"loadPipette",
+{
+"pipetteName": "p50_multi_flex",
+"mount": "right"
+}
+],
+[
+"home",
+{}
+],
+[
+"setRailLights",
+{
+"on": false
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": false,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 135.0
+}
+}
+],
+[
+"setRailLights",
+{
+"on": true
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 130.01
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 125.03
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 111.69
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 106.7
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 101.72
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 115.05
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 110.07
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.02,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 104.35
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.69,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 100.2
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 12.0,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 104.76
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.47,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 134.8
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 124.08,
+"coordinates": {
+"x": 126.23,
+"y": 168.35,
+"z": 134.8
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 122.06,
+"coordinates": {
+"x": 253.43,
+"y": 329.26,
+"z": 134.8
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 128.72
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 120.96
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 117.89
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 114.26
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 111.2
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.45,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 108.38
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 11.99,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 101.67
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 11.99,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 108.38
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 11.99,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 101.67
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 110.2
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 106.57
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 102.27
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 105.89
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 102.83
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.45,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 110.23
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 104.16
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 110.23
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 100.89
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 105.19
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 19.03,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 100.5
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 104.8
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 101.17
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 108.94
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 11.99,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 102.23
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 100.18
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 102.23
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 11.99,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 108.94
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 100.41
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.45,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 107.81
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 253.4284319990556,
+"y": 329.2589509106894,
+"z": 138.38
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 124.08,
+"coordinates": {
+"x": 191.2,
+"y": 240.91,
+"z": 138.38
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 122.06,
+"coordinates": {
+"x": 64.0,
+"y": 80.0,
+"z": 138.38
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 10.68,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 132.3
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 129.24
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 126.17
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 112.71
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 109.08
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 104.77
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 100.47
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 117.0
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 112.69
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 109.07
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 104.76
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 19.03,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 114.52
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 13.45,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 107.12
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 16.0,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 115.66
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 14.25,
+"coordinates": {
+"x": 64.00000000000003,
+"y": 80.0,
+"z": 134.82
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 162.93,
+"coordinates": {
+"x": 147.56,
+"y": 185.7,
+"z": 134.82
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 124.08,
+"coordinates": {
+"x": 85.33,
+"y": 97.35,
+"z": 134.82
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 122.06,
+"coordinates": {
+"x": 288.23,
+"y": 354.01,
+"z": 134.82
+}
+}
+],
+[
+"setRailLights",
+{
+"on": false
+}
+]
+]

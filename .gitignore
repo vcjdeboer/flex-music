@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+*.wav
+flex_take_*.csv
+.DS_Store

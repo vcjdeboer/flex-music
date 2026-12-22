@@ -1,0 +1,234 @@
+[
+[
+"loadPipette",
+{
+"pipetteName": "p50_multi_flex",
+"mount": "right"
+}
+],
+[
+"home",
+{}
+],
+[
+"setRailLights",
+{
+"on": false
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": false,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 135.0
+}
+}
+],
+[
+"setRailLights",
+{
+"on": true
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 21.36,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 115.83
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 23.97,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 109.12
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 21.36,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 119.75
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 157.83
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 21.36,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 138.66
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 23.97,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 131.95
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 21.36,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 121.32
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 17.96,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 159.4
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 32.0,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 120.15
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 32.0,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 106.49
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 26.91,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 161.94
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 28.51,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 126.31
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 28.51,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 113.48
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 21.36,
+"coordinates": {
+"x": 253.4,
+"y": 329.3,
+"z": 158.29
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 122.06,
+"coordinates": {
+"x": 380.6,
+"y": 168.39,
+"z": 158.29
+}
+}
+],
+[
+"moveToCoordinates",
+{
+"forceDirect": true,
+"speed": 149.22,
+"coordinates": {
+"x": 223.22,
+"y": 356.31,
+"z": 134.77
+}
+}
+],
+[
+"setRailLights",
+{
+"on": false
+}
+]
+]
