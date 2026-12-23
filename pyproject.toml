@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Christmas songs played by the motors of an Opentrons Flex, through PyLabRobot"
 readme = "README.md"
 requires-python = ">=3.10"
+license = {text = "MIT"}
 dependencies = [
   "pylabrobot @ git+https://github.com/PyLabRobot/pylabrobot.git@25777cf6d",
 ]

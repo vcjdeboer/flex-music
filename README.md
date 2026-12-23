@@ -89,3 +89,7 @@ position, now also sends PyLabRobot's default travel height.
 .venv/bin/pip install -e '.[test]'
 .venv/bin/python -m pytest
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
